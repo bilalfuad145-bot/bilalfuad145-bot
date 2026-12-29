@@ -31,3 +31,5 @@
 .hero-art{width:100%;min-width:0}
 @media(max-width:850px){.hero{grid-template-columns:1fr;gap:35px;padding-top:55px}.hero-art{width:100%;max-width:620px;margin:auto}.hero-copy{max-width:700px}.scroll-cue{display:none}}
 @media(max-width:640px){.hero{padding-top:48px;min-height:auto}.hero h1{font-size:clamp(40px,10vw,48px)}.hero-art{height:330px}.orbit-one{width:245px;height:245px}.orbit-two{width:185px;height:185px}.orbit-three{width:295px;height:295px}.orbit-node{padding:7px 8px}.orbit-node small{font-size:7px}.node-python,.node-data{left:4%}.node-agents,.node-llm{right:4%}.hero-avatar{width:76px;height:76px;flex-basis:76px}.hero-profile{margin-bottom:18px}}
+
+@media(min-width:641px){.project-wide .project-image-wrap.astu-project-visual{aspect-ratio:auto;min-height:300px}.project-wide .project-image-wrap.astu-project-visual img{height:100%;aspect-ratio:auto;object-fit:contain}}
